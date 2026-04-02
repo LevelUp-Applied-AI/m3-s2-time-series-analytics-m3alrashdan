@@ -1,0 +1,14 @@
+
+Over the past 12 months, revenue exploded to $9.3M annually—peaking at $1.7M in Dec 2025—driven by retention gains to 98% and stable category leadership from Electronics, despite a sharp Jan 2026 dip.
+Revenue Trends
+
+Revenue skyrocketed from a $217,845 baseline in April 2025 to a peak of $1,708,515 in December 2025—a nearly 8x increase over nine months—before plunging 57.3% to $729,311 in January 2026. Monthly growth averaged explosive rates like +50.9% in November and +43.0% in December, fueled by Q3's 141.3% quarterly surge to $3,694,359 (Oct–Dec 2025). Q2 grew 75.6% to $1,530,860, but Q4 dipped 13.3% to $3,204,619 despite March's +62.1% rebound to $1,530,932. The January anomaly signals potential seasonality, holiday pull-forward, or external shocks, as total annual revenue hit $9,301,847. Growth stemmed from compounding momentum in late 2025, not steady progression.
+Customer Retention
+
+90-day cohort retention climbed steadily from 81.8% (Apr 2025) to a peak of 98.2% (Jan 2026), with recent cohorts dominating: 93.0–96.1% for Nov 2025–Mar 2026 versus weaker early ones like 72.4% (Jul 2025). Top performers—Oct–Jan at 89.7–98.2%—suggest superior acquisition channels or product-market fit in Q4 2025/Q1 2026, possibly tied to holiday campaigns or refined targeting. The Jul 2025 low (72.4%) hints at flawed summer acquisition, while rising trends indicate improving customer quality, correlating with revenue peaks.
+Category Performance
+
+Electronics consistently led at 49–54% share, anchoring stability as the #1 driver. Sports and Home & Kitchen tied for #2–#3 at 14–16% each, while Clothing (11–14%) and Health & Beauty (4–5%) held steady, with Books trailing at 1–2%. No shifts occurred in rankings or shares across months, implying balanced category growth proportional to overall revenue surges—no single category declined or exploded disproportionately. This fixed mix means business scaled uniformly, reducing risk from over-reliance but signaling untapped potential in laggards like Books or Health & Beauty.
+Recommendations
+
+Prioritize replicating Jan 2026 cohort tactics (98.2% retention) via Q2 acquisition audits—target whatever drove that spike to boost summer cohorts beyond Jul's 72.4% low. Investigate and mitigate January's 57.3% drop with seasonality buffers, like pre-holiday inventory ramps, aiming for Q1 2027 growth above Mar's 62.1%. Allocate 10–20% more marketing to Health & Beauty and Books to diversify from Electronics' 49–54% dominance, testing share gains without disrupting the stable mix. Track Q4 revenue closely; if dips recur, model contingency plans using $9.3M annual baseline.
